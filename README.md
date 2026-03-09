@@ -27,12 +27,14 @@ The pipeline is built with a focus on **reproducibility** and **scalability**:
 
 ### **Technical Summary (CLI Output)**
 The terminal output below shows the high-speed processing results of the custom `analyze_reads.py` script.
+
 <img width="538" height="300" alt="Ekran görüntüsü 2026-03-09 222728" src="https://github.com/user-attachments/assets/c4c25226-7de3-414b-a1bf-aecded3dc903" />
 
 ---
 
 ### **Key Distribution Plots**
 The following charts visualize the core characteristics of the sequencing run. Full high-resolution plots can be found in the `results/plots/` directory.
+
 <img width="581" height="493" alt="Ekran görüntüsü 2026-03-09 222755" src="https://github.com/user-attachments/assets/e50d2a1c-6e64-4689-9157-900e4e0ee395" />
 
     
