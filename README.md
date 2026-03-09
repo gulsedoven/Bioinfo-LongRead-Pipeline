@@ -67,7 +67,7 @@ Gülse Döven
     1)Nextflow installed.
     2)Conda or Miniconda installed.
   # Clone the repository
-    git clone <your-repository-url>
+    git clone https://github.com/gulsedoven/Bioinfo-LongRead-Pipeline.git
     cd <repository-folder>
   # Run the pipeline with default parameters
     nextflow run main.nf
